@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mobility Assessment Tools</title>
+  <style>
+    :root{--bg:#eef4ff;--surface:#ffffff;--text:#0f172a;--muted:#64748b;--line:#dbe3ee;--shadow:0 12px 28px rgba(15,23,42,.10)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(135deg,#e0f2fe 0%,#eef4ff 35%,#f5f3ff 70%,#fff7ed 100%);color:var(--text)}
+    .wrap{max-width:920px;margin:0 auto;padding:28px 16px}
+    .hero{background:linear-gradient(135deg,#0f172a 0%,#1d4ed8 45%,#7c3aed 100%);color:#fff;border-radius:24px;padding:24px;box-shadow:var(--shadow);margin-bottom:18px}
+    h1{margin:0;font-size:clamp(28px,4vw,42px);line-height:1.05;letter-spacing:-0.03em}
+    .sub{margin:8px 0 0;color:rgba(255,255,255,.82);font-size:15px}
+    .tools{display:grid;gap:12px}
+    a.tool{display:block;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px 20px;text-decoration:none;color:var(--text);font-size:20px;font-weight:800;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease,background .15s ease}
+    a.tool:hover{transform:translateY(-2px);border-color:#93c5fd;background:#f8fbff}
+    .b{border-left:8px solid #2563eb}
+    .m{border-left:8px solid #8b5cf6}
+    .s{border-left:8px solid #06b6d4}
+    .e{border-left:8px solid #f59e0b}
+    .name{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:800;margin-right:10px;vertical-align:middle}
+    .b .name{background:#dbeafe;color:#1e3a8a}
+    .m .name{background:#ede9fe;color:#5b21b6}
+    .s .name{background:#cffafe;color:#155e75}
+    .e .name{background:#fef3c7;color:#92400e}
+    @media(max-width:640px){.wrap{padding:14px}.hero{padding:18px}a.tool{font-size:18px;padding:16px 18px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <h1>Mobility Assessment Tools</h1>
+      <p class="sub">Select a tool to open.</p>
+    </section>
+    <section class="tools" aria-label="Mobility assessment tools">
+      <a class="tool b" href="https://ghptdepartment-oss.github.io/bergbalancescalecalculator/" target="_blank" rel="noopener noreferrer"><span class="name">BBS</span> Berg Balance Scale</a>
+      <a class="tool m" href="https://ghptdepartment-oss.github.io/mrmicalculator/" target="_blank" rel="noopener noreferrer"><span class="name">MRMI</span> Modified Rivermead Mobility Index</a>
+      <a class="tool s" href="https://ghptdepartment-oss.github.io/sppbcalculator/" target="_blank" rel="noopener noreferrer"><span class="name">SPPB</span> SPPB</a>
+      <a class="tool e" href="https://ghptdepartment-oss.github.io/emscalculator/" target="_blank" rel="noopener noreferrer"><span class="name">EMS</span> Elderly Mobility Scale</a>
+    </section>
+  </main>
+</body>
+</html>
